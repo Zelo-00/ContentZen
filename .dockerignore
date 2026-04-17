@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+.env
+.git
+data/browser_profiles/*
+data/*.enc
+data/*.png
+promt.txt
